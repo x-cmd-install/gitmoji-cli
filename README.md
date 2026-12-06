@@ -51,18 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 117 · **Merged PRs**: 1050 · **Open PRs**: 9 · **Closed issues**: 216 · **Open issues**: 17 · **Commits**: 1279
+- **Releases**: 117 · **Merged PRs**: 1050 · **Open PRs**: 10 · **Closed issues**: 216 · **Open issues**: 17 · **Commits**: 1279
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 0 | 8 | 0 | 2 | 0 |
-| last60d | 2026-10-06 | 0 | 3 | 8 | 0 | 2 | 8 |
-| 90d | 2026-09-06 | 0 | 8 | 8 | 0 | 2 | 12 |
-| last180d | 2026-06-08 | 0 | 20 | 8 | 0 | 3 | 22 |
-| 360d | 2025-12-10 | 0 | 50 | 9 | 0 | 4 | 54 |
-| last720d | 2024-12-15 | 2 | 141 | 9 | 2 | 9 | 153 |
+| 30d | 2026-11-06 | 0 | 0 | 9 | 0 | 2 | 0 |
+| last60d | 2026-10-07 | 0 | 3 | 9 | 0 | 2 | 0 |
+| 90d | 2026-09-07 | 0 | 8 | 9 | 0 | 2 | 0 |
+| last180d | 2026-06-09 | 0 | 20 | 9 | 0 | 3 | 0 |
+| 360d | 2025-12-11 | 0 | 50 | 10 | 0 | 4 | 0 |
+| last720d | 2024-12-16 | 2 | 141 | 10 | 2 | 9 | 153 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for gitmoji-cli lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T08:41:49Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T08:16:53Z._
