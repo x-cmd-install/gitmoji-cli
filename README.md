@@ -42,7 +42,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v9.7.0` (2025-05-16)
-- **Last commit**: 2026-12-26
+- **Last commit**: 2026-12-29
 - **Assets in release**: 3
 
 ## Popularity
@@ -51,18 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 117 · **Merged PRs**: 1052 · **Open PRs**: 13 · **Closed issues**: 216 · **Open issues**: 17 · **Commits**: 1281
+- **Releases**: 117 · **Merged PRs**: 1053 · **Open PRs**: 12 · **Closed issues**: 216 · **Open issues**: 17 · **Commits**: 1282
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 2 | 11 | 0 | 0 | 2 |
-| last60d | 2026-10-30 | 0 | 3 | 12 | 0 | 2 | 2 |
-| 90d | 2026-09-30 | 0 | 10 | 12 | 0 | 2 | 10 |
-| last180d | 2026-07-02 | 0 | 17 | 12 | 0 | 3 | 21 |
-| 360d | 2026-01-03 | 0 | 49 | 13 | 0 | 4 | 52 |
-| last720d | 2025-01-08 | 2 | 136 | 13 | 2 | 9 | 146 |
+| 30d | 2026-11-30 | 0 | 3 | 10 | 0 | 0 | 3 |
+| last60d | 2026-10-31 | 0 | 4 | 11 | 0 | 2 | 3 |
+| 90d | 2026-10-01 | 0 | 6 | 11 | 0 | 2 | 11 |
+| last180d | 2026-07-03 | 0 | 18 | 11 | 0 | 3 | 22 |
+| 360d | 2026-01-04 | 0 | 50 | 12 | 0 | 4 | 53 |
+| last720d | 2025-01-09 | 2 | 137 | 12 | 2 | 9 | 147 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for gitmoji-cli lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:53:50Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T07:05:19Z._
